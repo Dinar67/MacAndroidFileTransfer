@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MacAndroidFileTransfer.Browser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+514c6d542e1e589710b0eb0d811cea5bfb2b09ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("MacAndroidFileTransfer.Browser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MacAndroidFileTransfer.Browser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

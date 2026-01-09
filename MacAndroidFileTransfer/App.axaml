@@ -2,7 +2,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="using:MacAndroidFileTransfer"
              x:Class="MacAndroidFileTransfer.App"
-             RequestedThemeVariant="Default">
+             RequestedThemeVariant="Light">
              <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
 
     <Application.DataTemplates>
@@ -12,4 +12,50 @@
     <Application.Styles>
         <FluentTheme />
     </Application.Styles>
+             
+    <Application.Resources>
+        <DataTemplate x:Key="refresh_icon_gray">
+            <Viewbox Stretch="Uniform" ClipToBounds="False">
+                <Grid>
+                    <Path Name="path2" StrokeThickness="2" Stroke="#FF33363F">
+                        <Path.Data>
+                            <PathGeometry Figures="M14 15L10 19L14 23" FillRule="NonZero"/>
+                        </Path.Data>
+                    </Path>
+                    <Path Name="path4" StrokeThickness="2" Stroke="#FF33363F" StrokeLineCap="Round">
+                        <Path.Data>
+                            <PathGeometry Figures="M18.0622 8.5C18.6766 9.56413 19 10.7712 19 12C19 13.2288 18.6766 14.4359 18.0622 15.5C17.4478 16.5641 16.5641 17.4478 15.5 18.0622C14.4359 18.6766 13.2288 19 12 19" FillRule="NonZero"/>
+                        </Path.Data>
+                    </Path>
+                    <Path Name="path6" StrokeThickness="2" Stroke="#FF33363F">
+                        <Path.Data>
+                            <PathGeometry Figures="M10 9L14 5L10 1" FillRule="NonZero"/>
+                        </Path.Data>
+                    </Path>
+                    <Path Name="path8" StrokeThickness="2" Stroke="#FF33363F" StrokeLineCap="Round">
+                        <Path.Data>
+                            <PathGeometry Figures="M5.93782 15.5C5.32344 14.4359 5 13.2288 5 12C5 10.7712 5.32344 9.56413 5.93782 8.5C6.5522 7.43587 7.43587 6.5522 8.5 5.93782C9.56413 5.32344 10.7712 5 12 5" FillRule="NonZero"/>
+                        </Path.Data>
+                    </Path>
+                </Grid>
+            </Viewbox>
+        </DataTemplate>
+            
+        <DataTemplate x:Key="copy_file_icon_gray">
+            <Viewbox Stretch="Uniform" ClipToBounds="False">
+                <Grid>
+                    <Path Name="path2" StrokeThickness="2" Stroke="#FF33363F" StrokeJoin="Round">
+                        <Path.Data>
+                            <PathGeometry Figures="M8 7C8 6.05719 8 5.58579 8.29289 5.29289C8.58579 5 9.05719 5 10 5H11.7639C12.3653 5 12.666 5 12.9077 5.14935C13.1493 5.2987 13.2838 5.56766 13.5528 6.10557L14.5 8H18C18.9428 8 19.4142 8 19.7071 8.29289C20 8.58579 20 9.05719 20 10V13C20 13.9428 20 14.4142 19.7071 14.7071C19.4142 15 18.9428 15 18 15H10C9.05719 15 8.58579 15 8.29289 14.7071C8 14.4142 8 13.9428 8 13V7Z" FillRule="EvenOdd"/>
+                        </Path.Data>
+                    </Path>
+                    <Path Name="path4" StrokeThickness="2" Stroke="#FF33363F" StrokeJoin="Round">
+                        <Path.Data>
+                            <PathGeometry Figures="M17 15V17.4C17 17.9601 17 18.2401 16.891 18.454C16.7951 18.6422 16.6422 18.7951 16.454 18.891C16.2401 19 15.9601 19 15.4 19H5.6C5.03995 19 4.75992 19 4.54601 18.891C4.35785 18.7951 4.20487 18.6422 4.10899 18.454C4 18.2401 4 17.9601 4 17.4V9.6C4 9.03995 4 8.75992 4.10899 8.54601C4.20487 8.35785 4.35785 8.20487 4.54601 8.10899C4.75992 8 5.03995 8 5.6 8H8" FillRule="EvenOdd"/>
+                        </Path.Data>
+                    </Path>
+                </Grid>
+            </Viewbox>
+        </DataTemplate>
+    </Application.Resources>
 </Application>
