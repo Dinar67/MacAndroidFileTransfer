@@ -1,0 +1,15 @@
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/bin/Debug/net9.0/MacAndroidFileTransfer.deps.json
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/bin/Debug/net9.0/MacAndroidFileTransfer.dll
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/bin/Debug/net9.0/MacAndroidFileTransfer.pdb
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/MacAndroidFileTransfer.csproj.AssemblyReference.cache
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/Avalonia/resources
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/MacAndroidFileTransfer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/MacAndroidFileTransfer.AssemblyInfoInputs.cache
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/MacAndroidFileTransfer.AssemblyInfo.cs
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/MacAndroidFileTransfer.csproj.CoreCompileInputs.cache
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/MacAndroidFileTransfer.sourcelink.json
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/Avalonia/MacAndroidFileTransfer.dll
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/Avalonia/MacAndroidFileTransfer.pdb
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/refint/Avalonia/MacAndroidFileTransfer.dll
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/Debug/net9.0/ref/MacAndroidFileTransfer.dll

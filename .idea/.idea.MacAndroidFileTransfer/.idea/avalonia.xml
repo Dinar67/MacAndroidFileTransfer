@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="MacAndroidFileTransfer/App.axaml" value="MacAndroidFileTransfer.Browser/MacAndroidFileTransfer.Browser.csproj" />
+        <entry key="MacAndroidFileTransfer/Controls/RefreshIcon.axaml" value="MacAndroidFileTransfer.Browser/MacAndroidFileTransfer.Browser.csproj" />
+        <entry key="MacAndroidFileTransfer/Views/MainView.axaml" value="MacAndroidFileTransfer.Desktop/MacAndroidFileTransfer.Desktop.csproj" />
+        <entry key="MacAndroidFileTransfer/Views/MainWindow.axaml" value="MacAndroidFileTransfer.Browser/MacAndroidFileTransfer.Browser.csproj" />
+      </map>
+    </option>
+  </component>
+</project>
