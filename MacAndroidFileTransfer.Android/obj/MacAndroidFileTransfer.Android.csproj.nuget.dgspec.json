@@ -1,0 +1,214 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Android/MacAndroidFileTransfer.Android.csproj": {}
+  },
+  "projects": {
+    "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Android/MacAndroidFileTransfer.Android.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Android/MacAndroidFileTransfer.Android.csproj",
+        "projectName": "MacAndroidFileTransfer.Android",
+        "projectPath": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Android/MacAndroidFileTransfer.Android.csproj",
+        "packagesPath": "/Users/dinarlatypov/.nuget/packages/",
+        "outputPath": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Android/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/Users/dinarlatypov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0-android"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0-android35.0": {
+            "targetAlias": "net9.0-android",
+            "projectReferences": {
+              "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/MacAndroidFileTransfer.csproj": {
+                "projectPath": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/MacAndroidFileTransfer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0-android35.0": {
+          "targetAlias": "net9.0-android",
+          "dependencies": {
+            "Avalonia.Android": {
+              "target": "Package",
+              "version": "[11.2.1, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.3, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.Core.SplashScreen": {
+              "target": "Package",
+              "version": "[1.0.1.1, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "Avalonia": "11.2.1",
+            "Avalonia.Android": "11.2.1",
+            "Avalonia.Browser": "11.2.1",
+            "Avalonia.Desktop": "11.2.1",
+            "Avalonia.Diagnostics": "11.2.1",
+            "Avalonia.Fonts.Inter": "11.2.1",
+            "Avalonia.iOS": "11.2.1",
+            "Avalonia.Themes.Fluent": "11.2.1",
+            "CommunityToolkit.Mvvm": "8.3.2",
+            "Xamarin.AndroidX.Core.SplashScreen": "1.0.1.1"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.Android": {
+              "privateAssets": "all"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "android-arm64": {
+          "#import": []
+        },
+        "android-x64": {
+          "#import": []
+        }
+      }
+    },
+    "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/MacAndroidFileTransfer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/MacAndroidFileTransfer.csproj",
+        "projectName": "MacAndroidFileTransfer",
+        "projectPath": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/MacAndroidFileTransfer.csproj",
+        "packagesPath": "/Users/dinarlatypov/.nuget/packages/",
+        "outputPath": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/Users/dinarlatypov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.2.1, )",
+              "versionCentrallyManaged": true
+            },
+            "Avalonia.Diagnostics": {
+              "target": "Package",
+              "version": "[11.2.1, )",
+              "versionCentrallyManaged": true
+            },
+            "Avalonia.Fonts.Inter": {
+              "target": "Package",
+              "version": "[11.2.1, )",
+              "versionCentrallyManaged": true
+            },
+            "Avalonia.Themes.Fluent": {
+              "target": "Package",
+              "version": "[11.2.1, )",
+              "versionCentrallyManaged": true
+            },
+            "CommunityToolkit.Mvvm": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "Avalonia": "11.2.1",
+            "Avalonia.Android": "11.2.1",
+            "Avalonia.Browser": "11.2.1",
+            "Avalonia.Desktop": "11.2.1",
+            "Avalonia.Diagnostics": "11.2.1",
+            "Avalonia.Fonts.Inter": "11.2.1",
+            "Avalonia.iOS": "11.2.1",
+            "Avalonia.Themes.Fluent": "11.2.1",
+            "CommunityToolkit.Mvvm": "8.3.2",
+            "Xamarin.AndroidX.Core.SplashScreen": "1.0.1.1"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

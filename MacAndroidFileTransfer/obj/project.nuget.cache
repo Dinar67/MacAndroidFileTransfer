@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "lmHS/UzlgHE=",
+  "success": true,
+  "projectFilePath": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/MacAndroidFileTransfer.csproj",
+  "expectedPackageFiles": [
+    "/Users/dinarlatypov/.nuget/packages/avalonia/11.2.1/avalonia.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.buildservices/0.0.29/avalonia.buildservices.0.0.29.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.controls.colorpicker/11.2.1/avalonia.controls.colorpicker.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.controls.datagrid/11.2.1/avalonia.controls.datagrid.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.diagnostics/11.2.1/avalonia.diagnostics.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.fonts.inter/11.2.1/avalonia.fonts.inter.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.remote.protocol/11.2.1/avalonia.remote.protocol.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.themes.fluent/11.2.1/avalonia.themes.fluent.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/avalonia.themes.simple/11.2.1/avalonia.themes.simple.11.2.1.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/communitytoolkit.mvvm/8.3.2/communitytoolkit.mvvm.8.3.2.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/microcom.runtime/0.11.0/microcom.runtime.0.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
