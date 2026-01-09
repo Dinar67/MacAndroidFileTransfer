@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MacAndroidFileTransfer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+514c6d542e1e589710b0eb0d811cea5bfb2b09ea")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1668d60dab4030aa4a3e5eea1f95b604107012c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("MacAndroidFileTransfer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MacAndroidFileTransfer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

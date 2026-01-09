@@ -23,41 +23,69 @@ public partial class MainViewModel : ViewModelBase
             OnPropertyChanged();
         }
     }
-    public ICommand StartCommand { get; private set; }
+
+    private string _currentPath = "/sdcard/";
+    public string CurrentPath
+    {
+        get => _currentPath;
+        set {
+            _currentPath = value;
+            OnPropertyChanged();
+        }
+    }
     
     public MainViewModel()
     {
-        StartCommand = new AsyncRelayCommand(Start);
-        Items.Add(new FileSystemItem("Android!"));
-        Items.Add(new FileSystemItem("Dinar!"));
+        Refresh();
     }
 
-    private async Task Start()
+    [RelayCommand]
+    private async Task Refresh()
     {
-        await LoadAndroidFilesAsync();
-        
-        Console.WriteLine($"File 0: {_androidFiles[3]}");
+        Items = await LoadAndroidFilesAsync(CurrentPath);
     }
     
-    [ObservableProperty]
-    private ObservableCollection<string> _androidFiles = [];
+    [RelayCommand]
+    private async Task FileDoubleTapped(object sender)
+    {
+        if (sender != null
+            && sender is UserControl us
+            && us.DataContext is FileSystemItem fsi
+            && fsi.IsDirectory)
+        {
+            CurrentPath += $"{fsi.FileName}/";
+            await Refresh();
+        }
+            
+    }
+    
+    [RelayCommand]
+    private async Task BackToParentDirectory()
+    {
+        if(CurrentPath == "/sdcard/") return;
+        var index = CurrentPath.Substring(0, CurrentPath.Length - 1).LastIndexOf("/");
+        CurrentPath = CurrentPath.Remove(index+1);
+        await Refresh();
+    }
 
-    public async Task LoadAndroidFilesAsync(string path = "/sdcard/")
+    public async Task<List<FileSystemItem>> LoadAndroidFilesAsync(string path = "/sdcard/")
     {
         try
         {
             string output = await AdbService.RunCommandAsync($"shell ls -1 \"{path}\"");
             var files = output
                 .Split('\n')
-                .Select(line => line.Trim())
+                .Where(line => !string.IsNullOrWhiteSpace(line))
+                .Select(line => new FileSystemItem(line.Trim()))
                 .ToList();
 
-            AndroidFiles = new(files);
+            return new(files);
         }
         catch (Exception ex)
         {
             // Обработайте ошибку (покажите в UI)
             Console.WriteLine($"Error: {ex.Message}");
+            return new List<FileSystemItem>();
         }
     }
 }
