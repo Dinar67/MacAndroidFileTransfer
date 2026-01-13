@@ -61,6 +61,11 @@
               "version": "[9.0.3, )",
               "autoReferenced": true
             },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )",
+              "versionCentrallyManaged": true
+            },
             "Xamarin.AndroidX.Core.SplashScreen": {
               "target": "Package",
               "version": "[1.0.1.1, )",
@@ -77,6 +82,7 @@
             "Avalonia.iOS": "11.2.1",
             "Avalonia.Themes.Fluent": "11.2.1",
             "CommunityToolkit.Mvvm": "8.3.2",
+            "Newtonsoft.Json": "13.0.4",
             "Xamarin.AndroidX.Core.SplashScreen": "1.0.1.1"
           },
           "imports": [
@@ -176,6 +182,11 @@
               "target": "Package",
               "version": "[8.3.2, )",
               "versionCentrallyManaged": true
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )",
+              "versionCentrallyManaged": true
             }
           },
           "centralPackageVersions": {
@@ -188,6 +199,7 @@
             "Avalonia.iOS": "11.2.1",
             "Avalonia.Themes.Fluent": "11.2.1",
             "CommunityToolkit.Mvvm": "8.3.2",
+            "Newtonsoft.Json": "13.0.4",
             "Xamarin.AndroidX.Core.SplashScreen": "1.0.1.1"
           },
           "imports": [

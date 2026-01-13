@@ -25,8 +25,14 @@ build_property.EnableCodeStyleSeverity =
 [/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
+[/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/Views/FileManagerView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
 [/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/Views/MainView.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
 [/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/Views/MainWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer/Views/SettingsView.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

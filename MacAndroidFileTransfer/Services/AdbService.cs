@@ -5,11 +5,11 @@ using System.Threading.Tasks;
 
 namespace MacAndroidFileTransfer.Services;
 
-public static class AdbService
+public class AdbService : Service
 {
-    private static string AdbPath => OperatingSystem.IsWindows() ? "adb.exe" : "adb";
+    private string AdbPath => OperatingSystem.IsWindows() ? "adb.exe" : "adb";
 
-    public static async Task<string> RunCommandAsync(string arguments, CancellationToken ct = default)
+    public async Task<string> RunCommandAsync(string arguments, CancellationToken ct = default)
     {
         var psi = new ProcessStartInfo
         {

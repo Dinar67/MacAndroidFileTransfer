@@ -67,3 +67,4 @@
 /Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Desktop/obj/Debug/net9.0/MacAndroidFileTransfer.Desktop.pdb
 /Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Desktop/obj/Debug/net9.0/MacAndroidFileTransfer.Desktop.genruntimeconfig.cache
 /Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Desktop/obj/Debug/net9.0/ref/MacAndroidFileTransfer.Desktop.dll
+/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.Desktop/bin/Debug/net9.0/Newtonsoft.Json.dll

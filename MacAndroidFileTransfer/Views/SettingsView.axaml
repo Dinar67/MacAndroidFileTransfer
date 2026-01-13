@@ -1,0 +1,69 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:MacAndroidFileTransfer.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="MacAndroidFileTransfer.Views.SettingsView"
+             x:DataType="vm:SettingsViewModel">
+    <Design.DataContext>
+        <vm:SettingsViewModel></vm:SettingsViewModel>
+    </Design.DataContext>
+    <UserControl.DataContext>
+        <vm:SettingsViewModel></vm:SettingsViewModel>
+    </UserControl.DataContext>
+        <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+                <Grid Margin="30">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="4*"></ColumnDefinition>
+                        <ColumnDefinition Width="1*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="60"></RowDefinition>
+                        <RowDefinition Height="40"></RowDefinition>
+                        <RowDefinition Height="40"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    
+                    <Button Grid.Row="0" Grid.Column="0"
+                            Height="40" Width="40"
+                            VerticalAlignment="Center"
+                            Command="{Binding BackToFileManagerCommand}">
+                        <Button.Content>
+                            <ContentControl Width="30" Height="30" ClipToBounds="False"
+                                            ContentTemplate="{StaticResource left_arrow_icon_gray}"
+                                            Margin="0 0 8 8"></ContentControl>
+                        </Button.Content>
+                    </Button>
+                    <TextBlock Grid.Row="0" Grid.ColumnSpan="2"
+                               FontSize="28" 
+                               Foreground="{StaticResource main_gray_color}"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"
+                               FontWeight="Bold"
+                               TextWrapping="Wrap">
+                        Настройки
+                    </TextBlock>
+                    
+                    <TextBlock Grid.Row="1" Grid.Column="0"
+                        VerticalAlignment="Center"
+                        TextWrapping="Wrap"
+                        FontSize="16">
+                        Показывать скрытые папки
+                    </TextBlock>
+                    <CheckBox
+                        Grid.Column="1" Grid.Row="1"
+                        VerticalAlignment="Center"
+                        HorizontalAlignment="Center"
+                        IsChecked="{Binding SettingsService.Config.ShowHiddenFolders}"></CheckBox>
+                    
+                    <Button Grid.Row="2" Grid.ColumnSpan="2"
+                            Command="{Binding SaveSettingsCommand}" 
+                            Width="250" 
+                            HorizontalAlignment="Center">
+                        <TextBlock HorizontalAlignment="Center">
+                            Сохранить
+                        </TextBlock>
+                    </Button>
+                </Grid>
+        </ScrollViewer>
+</UserControl>

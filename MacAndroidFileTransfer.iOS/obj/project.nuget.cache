@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "UId9By1S2PM=",
+  "dgSpecHash": "No5VeWouTBQ=",
   "success": true,
   "projectFilePath": "/Users/dinarlatypov/RiderProjects/MacAndroidFileTransfer/MacAndroidFileTransfer.iOS/MacAndroidFileTransfer.iOS.csproj",
   "expectedPackageFiles": [
@@ -22,6 +22,7 @@
     "/Users/dinarlatypov/.nuget/packages/harfbuzzsharp.nativeassets.webassembly/7.3.0.3-preview.2.2/harfbuzzsharp.nativeassets.webassembly.7.3.0.3-preview.2.2.nupkg.sha512",
     "/Users/dinarlatypov/.nuget/packages/microcom.runtime/0.11.0/microcom.runtime.0.11.0.nupkg.sha512",
     "/Users/dinarlatypov/.nuget/packages/microsoft.net.illink.tasks/9.0.3/microsoft.net.illink.tasks.9.0.3.nupkg.sha512",
+    "/Users/dinarlatypov/.nuget/packages/newtonsoft.json/13.0.4/newtonsoft.json.13.0.4.nupkg.sha512",
     "/Users/dinarlatypov/.nuget/packages/skiasharp/2.88.8/skiasharp.2.88.8.nupkg.sha512",
     "/Users/dinarlatypov/.nuget/packages/skiasharp.nativeassets.ios/2.88.8/skiasharp.nativeassets.ios.2.88.8.nupkg.sha512",
     "/Users/dinarlatypov/.nuget/packages/skiasharp.nativeassets.linux/2.88.8/skiasharp.nativeassets.linux.2.88.8.nupkg.sha512",

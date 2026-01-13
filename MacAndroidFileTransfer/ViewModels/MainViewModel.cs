@@ -1,91 +1,54 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Collections.ObjectModel;
-using System.Linq;
-using System.Threading.Tasks;
-using System.Windows.Input;
+﻿using System.Collections.Generic;
 using Avalonia.Controls;
-using CommunityToolkit.Mvvm.ComponentModel;
-using CommunityToolkit.Mvvm.Input;
-using MacAndroidFileTransfer.Classes;
-using MacAndroidFileTransfer.Services;
+using MacAndroidFileTransfer.Views;
 
 namespace MacAndroidFileTransfer.ViewModels;
 
 public partial class MainViewModel : ViewModelBase
 {
-    private List<FileSystemItem> _items = new List<FileSystemItem>();
-    public List<FileSystemItem> Items
+    private static MainViewModel _instance;
+
+    private List<UserControl> _history = new();
+    private UserControl _currentPage;
+
+    public UserControl CurrentPage
     {
-        get => _items;
-        set {
-            _items = value;
+        get => _currentPage;
+        set
+        {
+            _currentPage = value;
+            (_currentPage.DataContext as ViewModelBase).Refresh();
             OnPropertyChanged();
         }
     }
 
-    private string _currentPath = "/sdcard/";
-    public string CurrentPath
-    {
-        get => _currentPath;
-        set {
-            _currentPath = value;
-            OnPropertyChanged();
-        }
-    }
-    
+    private int _pageIndex;
+
+    private bool CanGoBack => _pageIndex > 0;
+
     public MainViewModel()
     {
-        Refresh();
+        _instance = this;
+        Navigate(new FileManagerView());
     }
 
-    [RelayCommand]
-    private async Task Refresh()
+    public static void Navigate(UserControl page)
     {
-        Items = await LoadAndroidFilesAsync(CurrentPath);
+        if(_instance == null) return;
+        _instance.CurrentPage = page;
+        _instance._history.Add(page);
+        _instance._pageIndex = _instance._history.Count - 1;
     }
-    
-    [RelayCommand]
-    private async Task FileDoubleTapped(object sender)
+    private static void NavigateOnHistory(int pageIndex)
     {
-        if (sender != null
-            && sender is UserControl us
-            && us.DataContext is FileSystemItem fsi
-            && fsi.IsDirectory)
-        {
-            CurrentPath += $"{fsi.FileName}/";
-            await Refresh();
-        }
-            
-    }
-    
-    [RelayCommand]
-    private async Task BackToParentDirectory()
-    {
-        if(CurrentPath == "/sdcard/") return;
-        var index = CurrentPath.Substring(0, CurrentPath.Length - 1).LastIndexOf("/");
-        CurrentPath = CurrentPath.Remove(index+1);
-        await Refresh();
+        if(_instance == null) return;
+        _instance.CurrentPage = _instance._history[pageIndex];
     }
 
-    public async Task<List<FileSystemItem>> LoadAndroidFilesAsync(string path = "/sdcard/")
+    public static void BackPage()
     {
-        try
-        {
-            string output = await AdbService.RunCommandAsync($"shell ls -1 \"{path}\"");
-            var files = output
-                .Split('\n')
-                .Where(line => !string.IsNullOrWhiteSpace(line))
-                .Select(line => new FileSystemItem(line.Trim()))
-                .ToList();
-
-            return new(files);
-        }
-        catch (Exception ex)
-        {
-            // Обработайте ошибку (покажите в UI)
-            Console.WriteLine($"Error: {ex.Message}");
-            return new List<FileSystemItem>();
-        }
+        if(!_instance.CanGoBack) return;
+        NavigateOnHistory(--_instance._pageIndex);
+        _instance._history.RemoveAt(_instance._history.Count - 1);
     }
 }

@@ -1,0 +1,113 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             xmlns:vm="clr-namespace:MacAndroidFileTransfer.ViewModels"
+             xmlns:classes="clr-namespace:MacAndroidFileTransfer.Classes"
+             x:Class="MacAndroidFileTransfer.Views.FileManagerView"
+             x:DataType="vm:FileManagerViewModel">
+    <Design.DataContext>
+        <vm:FileManagerViewModel></vm:FileManagerViewModel>
+    </Design.DataContext>
+    <UserControl.DataContext>
+        <vm:FileManagerViewModel></vm:FileManagerViewModel>
+    </UserControl.DataContext>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="1.7*"></RowDefinition>
+            <RowDefinition Height="15*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid>
+            <Rectangle Fill="LightGray"></Rectangle>
+            <StackPanel HorizontalAlignment="Right" 
+                        VerticalAlignment="Center"
+                        Margin="0 0 10 0"
+                        Orientation="Horizontal">
+                <Button Height="40" Width="40" 
+                        Margin="0 0 10 0"
+                        ToolTip.Tip="Копировать файл. Выберите файл, который хотите скопировать, и нажмите на эту кнопку.">
+                    <Button.Content>
+                        <ContentControl Width="30" Height="30" ClipToBounds="False"
+                                        ContentTemplate="{StaticResource copy_file_icon_gray}"
+                                        Margin="0 0 5 5"></ContentControl>
+                    </Button.Content>
+                </Button>
+                <Button Height="40" Width="40" 
+                        ToolTip.Tip="Обновить список файлов"
+                        Command="{Binding RefreshCommand}"
+                        Margin="0 0 10 0">
+                    <Button.Content>
+                        <ContentControl Width="30" Height="30"
+                                        ContentTemplate="{StaticResource refresh_icon_gray}"
+                                        Margin="0 0 5 0"></ContentControl>
+                    </Button.Content>
+                </Button>
+                <Button Height="40" Width="40" 
+                        ToolTip.Tip="Настройки"
+                        Command="{Binding OpenSettingsCommand}">
+                    <Button.Content>
+                        <ContentControl Width="30" Height="30"
+                                        ContentTemplate="{StaticResource settings_icon_gray}">
+                        </ContentControl>
+                    </Button.Content>
+                </Button>
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Left" 
+                        VerticalAlignment="Center"
+                        Margin="10 0 10 0"
+                        Orientation="Horizontal">
+                <Button Height="40" Width="40" Margin="0 0 10 0"
+                        ToolTip.Tip="Назад на родительскую папку."
+                        Command="{Binding BackToParentDirectoryCommand}">
+                    <Button.Content>
+                        <ContentControl Width="30" Height="30" ClipToBounds="False"
+                                        ContentTemplate="{StaticResource left_arrow_icon_gray}"
+                                        Margin="0 0 5 5"></ContentControl>
+                    </Button.Content>
+                </Button>
+            </StackPanel>
+        </Grid>
+        
+        <Grid Grid.Row="1">
+            <Rectangle Fill="#B9B8B8"></Rectangle>
+            
+            <StackPanel Orientation="Horizontal" Margin="10 0" VerticalAlignment="Center">
+                <Button Margin="0 0 5 0">Mac os</Button>
+                <Button Margin="0 0 5 0">Android</Button>
+                <TextBlock Text="{Binding CurrentPath, Mode=OneWay, UpdateSourceTrigger=PropertyChanged}"
+                           VerticalAlignment="Center"></TextBlock>
+            </StackPanel>
+        </Grid>
+        
+        <Grid Grid.Row="2">
+            <ScrollViewer VerticalScrollBarVisibility="Hidden" Margin="0 0 0 10">
+                <ItemsControl ItemsSource="{Binding Items, Mode=OneWay, UpdateSourceTrigger=PropertyChanged}"
+                              Margin="0 5 0 0">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate DataType="classes:FileSystemItem">
+                            <UserControl HorizontalAlignment="Stretch" Margin="10 3 10 0" Height="20"
+                                         Background="White"
+                                         CornerRadius="5" 
+                                         PointerEntered="InputElement_OnPointerEntered"
+                                         PointerExited="InputElement_OnPointerExited"
+                                         DoubleTapped="InputElement_OnDoubleTapped">
+                                <UserControl.Styles>
+                                    <Style Selector="UserControl:pressed">
+                                        <Setter Property="Background" Value="LightBlue"/>
+                                    </Style>
+                                </UserControl.Styles>
+                                <StackPanel HorizontalAlignment="Left" VerticalAlignment="Center"
+                                            Orientation="Horizontal">
+                                    <TextBlock Margin="10 0" Text="{Binding FileName}"
+                                               FontSize="14"></TextBlock>
+                                </StackPanel>
+                            </UserControl>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>    
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</UserControl>

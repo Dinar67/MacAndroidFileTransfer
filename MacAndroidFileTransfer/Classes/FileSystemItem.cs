@@ -6,15 +6,14 @@ namespace MacAndroidFileTransfer.Classes;
 
 public class FileSystemItem
 {
-    public string FileName { get; private set; }
-    public string Name { get; private set; }
-    public string Extension { get; private set; }
+    public string path { get; private set; }
+    public string FileName => Path.GetFileName(path);
+    public string Name => Path.GetFileNameWithoutExtension(path);
+    public string Extension => Path.GetExtension(path);
     public bool IsDirectory => string.IsNullOrWhiteSpace(Extension);
 
-    public FileSystemItem(string fileName)
+    public FileSystemItem(string path)
     {
-        FileName = fileName;
-        Name = Path.GetFileNameWithoutExtension(fileName);
-        Extension = Path.GetExtension(fileName);
+        this.path = path;
     }
 }

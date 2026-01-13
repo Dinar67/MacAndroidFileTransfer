@@ -5,8 +5,10 @@
       <map>
         <entry key="MacAndroidFileTransfer/App.axaml" value="MacAndroidFileTransfer.Browser/MacAndroidFileTransfer.Browser.csproj" />
         <entry key="MacAndroidFileTransfer/Controls/RefreshIcon.axaml" value="MacAndroidFileTransfer.Browser/MacAndroidFileTransfer.Browser.csproj" />
+        <entry key="MacAndroidFileTransfer/Views/FileManagerView.axaml" value="MacAndroidFileTransfer.Desktop/MacAndroidFileTransfer.Desktop.csproj" />
         <entry key="MacAndroidFileTransfer/Views/MainView.axaml" value="MacAndroidFileTransfer.Desktop/MacAndroidFileTransfer.Desktop.csproj" />
         <entry key="MacAndroidFileTransfer/Views/MainWindow.axaml" value="MacAndroidFileTransfer.Browser/MacAndroidFileTransfer.Browser.csproj" />
+        <entry key="MacAndroidFileTransfer/Views/SettingsView.axaml" value="MacAndroidFileTransfer.Desktop/MacAndroidFileTransfer.Desktop.csproj" />
       </map>
     </option>
   </component>
